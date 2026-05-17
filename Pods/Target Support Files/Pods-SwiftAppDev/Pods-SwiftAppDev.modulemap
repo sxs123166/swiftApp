@@ -1,0 +1,6 @@
+framework module Pods_SwiftAppDev {
+  umbrella header "Pods-SwiftAppDev-umbrella.h"
+
+  export *
+  module * { export * }
+}
