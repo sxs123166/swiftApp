@@ -24,6 +24,10 @@
 		EB0482C52FB9A276001871F6 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = EB04827D2FB997C7001871F6 /* LaunchScreen.storyboard */; };
 		EB0482C62FB9A276001871F6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EB04827B2FB997C7001871F6 /* Assets.xcassets */; };
 		EB0482CD2FB9E997001871F6 /* SwiftAppDev.plist in Resources */ = {isa = PBXBuildFile; fileRef = EB0482CC2FB9E997001871F6 /* SwiftAppDev.plist */; };
+		EB7C47762FBDFDF2003DEDED /* HomeTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB7C47752FBDFDF2003DEDED /* HomeTableViewCell.swift */; };
+		EB7C47772FBDFDF2003DEDED /* HomeTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB7C47752FBDFDF2003DEDED /* HomeTableViewCell.swift */; };
+		EB7C477A2FBE0698003DEDED /* JSONTestViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB7C47792FBE0698003DEDED /* JSONTestViewController.swift */; };
+		EB7C477B2FBE0698003DEDED /* JSONTestViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB7C47792FBE0698003DEDED /* JSONTestViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -43,7 +47,9 @@
 		EB0482862FB99A6D001871F6 /* SecondViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondViewController.swift; sourceTree = "<group>"; };
 		EB04828B2FB99B07001871F6 /* MeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeViewController.swift; sourceTree = "<group>"; };
 		EB0482CA2FB9A276001871F6 /* SwiftAppDev.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftAppDev.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		EB0482CC2FB9E997001871F6 /* SwiftAppDev.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = SwiftAppDev.plist; sourceTree = SOURCE_ROOT; };
+		EB0482CC2FB9E997001871F6 /* SwiftAppDev.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = SwiftAppDev.plist; sourceTree = SOURCE_ROOT; };
+		EB7C47752FBDFDF2003DEDED /* HomeTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeTableViewCell.swift; sourceTree = "<group>"; };
+		EB7C47792FBE0698003DEDED /* JSONTestViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSONTestViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -108,12 +114,12 @@
 		EB0482712FB997C6001871F6 /* SwiftApp */ = {
 			isa = PBXGroup;
 			children = (
-				EB0482CC2FB9E997001871F6 /* SwiftAppDev.plist */,
+				EB0482802FB997C7001871F6 /* Info.plist */,
 				EB0482722FB997C6001871F6 /* AppDelegate.swift */,
 				EB0482742FB997C6001871F6 /* SceneDelegate.swift */,
 				EB04827B2FB997C7001871F6 /* Assets.xcassets */,
 				EB04827D2FB997C7001871F6 /* LaunchScreen.storyboard */,
-				EB0482802FB997C7001871F6 /* Info.plist */,
+				EB0482CC2FB9E997001871F6 /* SwiftAppDev.plist */,
 				EB0482882FB99A78001871F6 /* Home */,
 				EB0482892FB99A8F001871F6 /* Second */,
 				EB04828A2FB99A9F001871F6 /* Me */,
@@ -125,6 +131,8 @@
 			isa = PBXGroup;
 			children = (
 				EB0482762FB997C6001871F6 /* HomeViewController.swift */,
+				EB7C47752FBDFDF2003DEDED /* HomeTableViewCell.swift */,
+				EB7C47782FBE0670003DEDED /* SubViewControllers */,
 			);
 			path = Home;
 			sourceTree = "<group>";
@@ -143,6 +151,14 @@
 				EB04828B2FB99B07001871F6 /* MeViewController.swift */,
 			);
 			path = Me;
+			sourceTree = "<group>";
+		};
+		EB7C47782FBE0670003DEDED /* SubViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				EB7C47792FBE0698003DEDED /* JSONTestViewController.swift */,
+			);
+			path = SubViewControllers;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -336,11 +352,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EB7C47772FBDFDF2003DEDED /* HomeTableViewCell.swift in Sources */,
 				EB04828C2FB99B07001871F6 /* MeViewController.swift in Sources */,
 				EB0482872FB99A6D001871F6 /* SecondViewController.swift in Sources */,
 				EB0482772FB997C6001871F6 /* HomeViewController.swift in Sources */,
 				EB0482732FB997C6001871F6 /* AppDelegate.swift in Sources */,
 				EB0482752FB997C6001871F6 /* SceneDelegate.swift in Sources */,
+				EB7C477A2FBE0698003DEDED /* JSONTestViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -348,11 +366,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EB7C47762FBDFDF2003DEDED /* HomeTableViewCell.swift in Sources */,
 				EB0482BE2FB9A276001871F6 /* MeViewController.swift in Sources */,
 				EB0482BF2FB9A276001871F6 /* SecondViewController.swift in Sources */,
 				EB0482C02FB9A276001871F6 /* HomeViewController.swift in Sources */,
 				EB0482C12FB9A276001871F6 /* AppDelegate.swift in Sources */,
 				EB0482C22FB9A276001871F6 /* SceneDelegate.swift in Sources */,
+				EB7C477B2FBE0698003DEDED /* JSONTestViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
