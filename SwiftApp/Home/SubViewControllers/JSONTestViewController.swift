@@ -11,7 +11,7 @@ import UIKit
 struct User: Codable {
     let id: Int
     let name: String
-    let email: String
+    let email: String?
     let isActive: Bool
 
     // 如果 JSON key 与属性名不一致，用 CodingKeys 映射
@@ -45,12 +45,36 @@ class JSONTestViewController: UIViewController {
             let user = try JSONDecoder().decode(User.self, from: jsonData)
             print(user.name)     // 张三
             print(user.isActive) // true
+            if let email = user.email {
+                print(email)
+            } else {
+                print("default")
+            }
+            print(user.email ?? "default")
+        } catch {
+            print("解析失败：\(error)")
+        }
+        
+        
+        
+        
+        
+        let jsonArray = """
+        [
+            {"id": 1, "name": "张三", "email": "a@example.com", "is_active": true},
+            {"id": 2, "name": "李四", "email": "b@example.com", "is_active": false}
+        ]
+        """
+
+        let data = jsonArray.data(using: .utf8)!
+    
+        do {
+            let users = try JSONDecoder().decode([User].self, from: data)
+            users.forEach { print($0.name) }
         } catch {
             print("解析失败：\(error)")
         }
     }
     
-
-
-
+    
 }
